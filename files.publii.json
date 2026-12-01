@@ -117,7 +117,7 @@
     {
         "path": "/authors/james-k-perry/index.html",
         "type": "file",
-        "md5": "fc456e1f445c4cdd71a91a8661dd62c0"
+        "md5": "50e3ab6a785548d0c0734dead228bdb4"
     },
     {
         "path": "authors/james-k-perry/page",
@@ -132,7 +132,7 @@
     {
         "path": "/authors/james-k-perry/page/2/index.html",
         "type": "file",
-        "md5": "49c998df3993be0640255113390fc3dc"
+        "md5": "2bd41f8d08ab73410a1b1e34e5f03bdb"
     },
     {
         "path": "authors/james-k-perry/page/3",
@@ -142,7 +142,17 @@
     {
         "path": "/authors/james-k-perry/page/3/index.html",
         "type": "file",
-        "md5": "4407498385f139b91297f70ed72babe0"
+        "md5": "6e1bd869e34d1a310cd475d8f95109d6"
+    },
+    {
+        "path": "authors/james-k-perry/page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/james-k-perry/page/4/index.html",
+        "type": "file",
+        "md5": "fbeed833b348ff001502c0fbe1bdd538"
     },
     {
         "path": "beautiful-decorative-details-that-transform-your-home",
@@ -163,6 +173,16 @@
         "path": "/contact-us/index.html",
         "type": "file",
         "md5": "ef241997e2a90710cd2174511c0269a3"
+    },
+    {
+        "path": "creating-a-beautiful-home-through-thoughtful-interior-design-choices",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-a-beautiful-home-through-thoughtful-interior-design-choices/index.html",
+        "type": "file",
+        "md5": "68365222d3c4b66f8b763be861892175"
     },
     {
         "path": "creating-a-stylish-and-comfortable-living-room-with-elegant-upholstered-furniture",
@@ -252,17 +272,17 @@
     {
         "path": "/enhancing-home-interiors-with-stylish-and-functional-lighting/index.html",
         "type": "file",
-        "md5": "0a196784127ea4ac50197e4941ffe850"
+        "md5": "330339f96e363a03b707a5a7958e3ca0"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "4b1e5c57f799dff8d54fb25ba8602bd4"
+        "md5": "dc5d6ca53c52cdc8f9576489ffaa54b7"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "f7790a3db8f0f563ae828fe62dc0f6f5"
+        "md5": "14d130e0f9a8b5656561f58b8b4c9014"
     },
     {
         "path": "floor-lamps-elegant-lighting-ideas-for-every-room",
@@ -295,6 +315,26 @@
         "md5": "21c04d1be304ec159db44cdad13a6302"
     },
     {
+        "path": "how-to-choose-the-perfect-sofa-for-a-comfortable-and-stylish-living-room",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-choose-the-perfect-sofa-for-a-comfortable-and-stylish-living-room/index.html",
+        "type": "file",
+        "md5": "1a89a53ab1d74bc41d4e7d6cad94c68a"
+    },
+    {
+        "path": "how-to-create-a-luxurious-and-comfortable-living-room-with-elegant-furniture",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-create-a-luxurious-and-comfortable-living-room-with-elegant-furniture/index.html",
+        "type": "file",
+        "md5": "bc8793708a9e697d67f6d8f66b081244"
+    },
+    {
         "path": "how-to-create-a-sophisticated-living-room-with-luxurious-seating",
         "type": "directory",
         "md5": false
@@ -307,7 +347,7 @@
     {
         "path": "index.html",
         "type": "file",
-        "md5": "f8ae8e349872fede70d4adb32aceb775"
+        "md5": "e64a9b9a9dfc44fa10c2265e19f9a7e4"
     },
     {
         "path": "inspiring-wall-colors-and-accent-paints-for-modern-interiors",
@@ -1745,6 +1785,306 @@
         "md5": "2df73700ec9f97e3aaf644fb7030fdc6"
     },
     {
+        "path": "media/posts/34",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/34/images-2026-12-01T183328.046.jpg",
+        "type": "file",
+        "md5": "71dbb8924a06461cf4544258ef22b658"
+    },
+    {
+        "path": "/media/posts/34/images-2026-12-01T183350.680.jpg",
+        "type": "file",
+        "md5": "ddb50a503715cbb5ebacf300eeaf4469"
+    },
+    {
+        "path": "media/posts/34/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183328.046-2xl.jpg",
+        "type": "file",
+        "md5": "ab254aada818270d9369efcf19dc1ef1"
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183328.046-lg.jpg",
+        "type": "file",
+        "md5": "ab254aada818270d9369efcf19dc1ef1"
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183328.046-md.jpg",
+        "type": "file",
+        "md5": "ab254aada818270d9369efcf19dc1ef1"
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183328.046-sm.jpg",
+        "type": "file",
+        "md5": "ab254aada818270d9369efcf19dc1ef1"
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183328.046-sm2.jpg",
+        "type": "file",
+        "md5": "935143ecd512e114626552e1b3980c7b"
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183328.046-xl.jpg",
+        "type": "file",
+        "md5": "ab254aada818270d9369efcf19dc1ef1"
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183328.046-xs.jpg",
+        "type": "file",
+        "md5": "b899420c9cb0cf355d669988d59e37be"
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183350.680-lg.jpg",
+        "type": "file",
+        "md5": "1b7b9492c6092e3cfaeea672df956141"
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183350.680-md.jpg",
+        "type": "file",
+        "md5": "1b7b9492c6092e3cfaeea672df956141"
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183350.680-sm.jpg",
+        "type": "file",
+        "md5": "3c31e94c1ca41452163b42c607833b38"
+    },
+    {
+        "path": "/media/posts/34/responsive/images-2026-12-01T183350.680-xs.jpg",
+        "type": "file",
+        "md5": "5f7a1e3ea3a2d7755403be0e3637be40"
+    },
+    {
+        "path": "media/posts/35",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/35/images-2026-12-01T183727.338.jpg",
+        "type": "file",
+        "md5": "bef247e9f8c0d6fff4e3b6fe092bd2ec"
+    },
+    {
+        "path": "/media/posts/35/images-2026-12-01T183731.723.jpg",
+        "type": "file",
+        "md5": "3e0c0db4859a2974fa9df4fdd889641e"
+    },
+    {
+        "path": "media/posts/35/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183727.338-2xl.jpg",
+        "type": "file",
+        "md5": "2c7906571286f627e5460f4d621b5320"
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183727.338-lg.jpg",
+        "type": "file",
+        "md5": "2c7906571286f627e5460f4d621b5320"
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183727.338-md.jpg",
+        "type": "file",
+        "md5": "2c7906571286f627e5460f4d621b5320"
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183727.338-sm.jpg",
+        "type": "file",
+        "md5": "0cf672c45f6a4f483f97157d771c8c69"
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183727.338-sm2.jpg",
+        "type": "file",
+        "md5": "2709ba1d79c14e7db747b02e1f449cc3"
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183727.338-xl.jpg",
+        "type": "file",
+        "md5": "2c7906571286f627e5460f4d621b5320"
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183727.338-xs.jpg",
+        "type": "file",
+        "md5": "d46c62558787de43e1017dc5215f8f1e"
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183731.723-lg.jpg",
+        "type": "file",
+        "md5": "6e855164e31c08d735945c25e5be45b3"
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183731.723-md.jpg",
+        "type": "file",
+        "md5": "6e855164e31c08d735945c25e5be45b3"
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183731.723-sm.jpg",
+        "type": "file",
+        "md5": "ff0bd7635eddaab7f1443225ee81a6cf"
+    },
+    {
+        "path": "/media/posts/35/responsive/images-2026-12-01T183731.723-xs.jpg",
+        "type": "file",
+        "md5": "d6a792c2179176e408f4b587a9229658"
+    },
+    {
+        "path": "media/posts/36",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/36/images-2026-12-01T184445.160.jpg",
+        "type": "file",
+        "md5": "e3707b7a83022c56b38930c1106ae968"
+    },
+    {
+        "path": "/media/posts/36/images-2026-12-01T184519.794.jpg",
+        "type": "file",
+        "md5": "4429292768a89c7afd6baaf7eb060928"
+    },
+    {
+        "path": "media/posts/36/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184445.160-2xl.jpg",
+        "type": "file",
+        "md5": "82970355bd7c650c967e04d8ca01833e"
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184445.160-lg.jpg",
+        "type": "file",
+        "md5": "82970355bd7c650c967e04d8ca01833e"
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184445.160-md.jpg",
+        "type": "file",
+        "md5": "82970355bd7c650c967e04d8ca01833e"
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184445.160-sm.jpg",
+        "type": "file",
+        "md5": "15eb376befdcd16c91d35b9de0f7fd4a"
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184445.160-sm2.jpg",
+        "type": "file",
+        "md5": "77265e89cc690ae024d4778360e6688b"
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184445.160-xl.jpg",
+        "type": "file",
+        "md5": "82970355bd7c650c967e04d8ca01833e"
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184445.160-xs.jpg",
+        "type": "file",
+        "md5": "54c3422bb48be19b1764076ebe434c83"
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184519.794-lg.jpg",
+        "type": "file",
+        "md5": "6230f62bcaa8ea28dbf8d603e345d26f"
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184519.794-md.jpg",
+        "type": "file",
+        "md5": "6230f62bcaa8ea28dbf8d603e345d26f"
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184519.794-sm.jpg",
+        "type": "file",
+        "md5": "e06594d75736f1de48f2bdd4b8153558"
+    },
+    {
+        "path": "/media/posts/36/responsive/images-2026-12-01T184519.794-xs.jpg",
+        "type": "file",
+        "md5": "089a7cea22e775bc92702378b567c239"
+    },
+    {
+        "path": "media/posts/37",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/37/images-2026-12-01T185014.938.jpg",
+        "type": "file",
+        "md5": "90b96431686bc4d3decbb39036a32971"
+    },
+    {
+        "path": "/media/posts/37/images-2026-12-01T185024.710.jpg",
+        "type": "file",
+        "md5": "959b08c5a663f50648d6a15434331f48"
+    },
+    {
+        "path": "media/posts/37/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185014.938-2xl.jpg",
+        "type": "file",
+        "md5": "8e1a55517cc00b7fcde054c7e3f0c298"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185014.938-lg.jpg",
+        "type": "file",
+        "md5": "8e1a55517cc00b7fcde054c7e3f0c298"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185014.938-md.jpg",
+        "type": "file",
+        "md5": "8e1a55517cc00b7fcde054c7e3f0c298"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185014.938-sm.jpg",
+        "type": "file",
+        "md5": "80fae12a8082e42956cce35cd18f3928"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185014.938-sm2.jpg",
+        "type": "file",
+        "md5": "a4823ceace83434d8873f7fc049620b5"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185014.938-xl.jpg",
+        "type": "file",
+        "md5": "8e1a55517cc00b7fcde054c7e3f0c298"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185014.938-xs.jpg",
+        "type": "file",
+        "md5": "58bf2ae171ae591ebe462d52af59f95a"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185024.710-lg.jpg",
+        "type": "file",
+        "md5": "036ce6bfa3c9bcc7d4bd65436ebd7ee8"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185024.710-md.jpg",
+        "type": "file",
+        "md5": "036ce6bfa3c9bcc7d4bd65436ebd7ee8"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185024.710-sm.jpg",
+        "type": "file",
+        "md5": "036ce6bfa3c9bcc7d4bd65436ebd7ee8"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-01T185024.710-xs.jpg",
+        "type": "file",
+        "md5": "dfaa81c0dd0c3596eac8d00e03d8bc95"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -1922,7 +2262,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "cc176e325dcbdea691d59829b35f98ce"
+        "md5": "81456bb2f8d56efbc3a3c10c5a26811d"
     },
     {
         "path": "page/3",
@@ -1932,7 +2272,17 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "bfcfbfcad8a99e4851c98bb751c3e22f"
+        "md5": "146e0f30d7111d9d40760fdd6c7b088c"
+    },
+    {
+        "path": "page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/4/index.html",
+        "type": "file",
+        "md5": "0da6668fd664b432cb067749ecf7ea86"
     },
     {
         "path": "pivacy-policy",
@@ -1952,7 +2302,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "c8bc71f5eb96e851338051bdd1798289"
+        "md5": "f24622624672144d8239d28158423a0e"
     },
     {
         "path": "sitemap.xsl",
@@ -1977,7 +2327,7 @@
     {
         "path": "/stylish-design-ideas-for-modern-and-timeless-interiors/index.html",
         "type": "file",
-        "md5": "2a7b151d9c6287af481fa811734f4aec"
+        "md5": "0d214a238479633c9af2f7c7a6d2af0e"
     },
     {
         "path": "stylish-ideas-for-home-lighting-and-lamps",
@@ -2032,12 +2382,12 @@
     {
         "path": "/tags/home-lighting-and-lamps/index.html",
         "type": "file",
-        "md5": "54c4701a33207ee1d6510859a4170e0b"
+        "md5": "e2e326fb7ec93cb4507845dea846a4ed"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "0c28206e727c0dff0076bc182ba1ecff"
+        "md5": "76b66433ba2e493635d889290134411b"
     },
     {
         "path": "tags/l-shaped-sectional-sofas",
@@ -2067,7 +2417,7 @@
     {
         "path": "/tags/living-room-designs-and-sofas/index.html",
         "type": "file",
-        "md5": "25cb15dda2f280ee0655fde60caa18b1"
+        "md5": "c8db705084fdcd3e805bf4251d50061b"
     },
     {
         "path": "tags/modern-decor-accessories",
@@ -2077,7 +2427,7 @@
     {
         "path": "/tags/modern-decor-accessories/index.html",
         "type": "file",
-        "md5": "d92c21ed41dee46c15edf6b8fa2c000b"
+        "md5": "ffcfdb28fd9c9eeb2de6f0e2046d4ad7"
     },
     {
         "path": "tags/neutral-wall-colors",
@@ -2087,7 +2437,7 @@
     {
         "path": "/tags/neutral-wall-colors/index.html",
         "type": "file",
-        "md5": "1e72d88c673bcb40318471db6aecae5d"
+        "md5": "e83a18b87dc321882e142e55a066bde5"
     },
     {
         "path": "tags/paint-trends",
@@ -2107,7 +2457,7 @@
     {
         "path": "/tags/pendant-and-hanging-lights/index.html",
         "type": "file",
-        "md5": "5a7902e45460cde5937f7fd1a91a1c80"
+        "md5": "5b797a4c36714e3a0fb59d274f22b073"
     },
     {
         "path": "tags/small-layouts",
@@ -2157,7 +2507,7 @@
     {
         "path": "/tags/velvet-couches/index.html",
         "type": "file",
-        "md5": "774d48db1db52e4e0816587bed4bb67e"
+        "md5": "a2e0f13daab08f9fb3950956c1ce4c5a"
     },
     {
         "path": "tags/wall-art-and-mirrors",
@@ -2167,7 +2517,7 @@
     {
         "path": "/tags/wall-art-and-mirrors/index.html",
         "type": "file",
-        "md5": "ced50ec097900b45a0f548365d6e4130"
+        "md5": "969589969ba29a384cefc90762c551fc"
     },
     {
         "path": "tags/wall-colors-and-accent-paints",
@@ -2177,7 +2527,7 @@
     {
         "path": "/tags/wall-colors-and-accent-paints/index.html",
         "type": "file",
-        "md5": "6f7986739f7771b12194eca324184fa3"
+        "md5": "b0b94298bd0cd732ebfdd8b636240681"
     },
     {
         "path": "throw-pillows-stylish-and-comfortable-accessories-for-modern-home-decor",
@@ -2227,6 +2577,16 @@
     {
         "path": "/transform-your-interior-with-depth-style-and-personality/index.html",
         "type": "file",
-        "md5": "5b57fe022b871f2c239ab271996900ea"
+        "md5": "b69875b3a96cd921af2244eb118feac1"
+    },
+    {
+        "path": "transforming-your-home-with-creative-interior-design-ideas",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/transforming-your-home-with-creative-interior-design-ideas/index.html",
+        "type": "file",
+        "md5": "9b53ec95dcecbfa76516e97ab2817477"
     }
 ]
